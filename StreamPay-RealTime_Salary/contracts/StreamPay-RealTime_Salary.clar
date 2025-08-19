@@ -319,7 +319,6 @@
 )
 
 ;; Admin functions
-
 ;; Update protocol fee rate (only contract owner)
 (define-public (update-protocol-fee-rate (new-rate uint))
   (begin
