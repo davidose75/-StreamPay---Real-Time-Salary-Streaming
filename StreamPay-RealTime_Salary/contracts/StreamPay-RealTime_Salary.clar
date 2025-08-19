@@ -304,7 +304,6 @@
     (ok true)
   )
 )
-
 ;; Update stream with manual block progression (for testing)
 (define-public (advance-stream-time (stream-id uint) (blocks-to-add uint))
   (let (
