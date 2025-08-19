@@ -67,7 +67,6 @@
 (define-read-only (get-user-streams (user principal))
   (default-to { stream-ids: (list) } (map-get? user-streams { user: user }))
 )
-
 ;; Calculate available amount to withdraw
 (define-read-only (calculate-withdrawable-amount (stream-id uint))
   (let (
