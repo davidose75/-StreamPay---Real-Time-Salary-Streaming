@@ -1,0 +1,19 @@
+[project]
+name = 'StreamPay-RealTime_Salary'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.StreamPay-RealTime_Salary]
+path = 'contracts/StreamPay-RealTime_Salary.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
