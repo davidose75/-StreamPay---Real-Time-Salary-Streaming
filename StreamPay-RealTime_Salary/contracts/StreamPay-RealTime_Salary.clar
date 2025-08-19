@@ -328,7 +328,6 @@
     (ok true)
   )
 )
-
 ;; Get protocol fee rate
 (define-read-only (get-protocol-fee-rate)
   (var-get protocol-fee-rate)
