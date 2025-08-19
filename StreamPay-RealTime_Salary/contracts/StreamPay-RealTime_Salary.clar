@@ -289,7 +289,6 @@
       )
       true
     )
-    
     ;; Return remaining balance to employer
     (if (> remaining-balance u0)
       (try! (as-contract (stx-transfer? remaining-balance tx-sender (get employer stream-data))))
