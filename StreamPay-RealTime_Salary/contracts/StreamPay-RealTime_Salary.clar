@@ -355,7 +355,6 @@
     (ok true)
   )
 )
-
 ;; Helper function to get stream end block
 (define-read-only (get-stream-end-block (stream-id uint))
   (let (
