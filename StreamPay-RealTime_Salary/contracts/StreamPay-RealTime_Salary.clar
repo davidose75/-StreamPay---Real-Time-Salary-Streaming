@@ -241,7 +241,6 @@
     (ok true)
   )
 )
-
 ;; Resume stream (employer function)
 (define-public (resume-stream (stream-id uint))
   (let (
