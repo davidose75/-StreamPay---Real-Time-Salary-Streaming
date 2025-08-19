@@ -178,7 +178,6 @@
     (ok stream-id)
   )
 )
-
 ;; Withdraw from stream (employee function)
 (define-public (withdraw-from-stream (stream-id uint))
   (let (
