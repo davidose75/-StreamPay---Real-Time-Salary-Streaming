@@ -266,7 +266,6 @@
     (ok true)
   )
 )
-
 ;; Cancel stream (employer function)
 (define-public (cancel-stream (stream-id uint))
   (let (
