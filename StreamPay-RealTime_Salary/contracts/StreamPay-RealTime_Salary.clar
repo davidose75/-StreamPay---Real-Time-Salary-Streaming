@@ -220,7 +220,6 @@
     )
   )
 )
-
 ;; Pause stream (employer function)
 (define-public (pause-stream (stream-id uint))
   (let (
