@@ -105,7 +105,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new salary stream
 (define-public (create-stream 
   (employee principal) 
